@@ -80,7 +80,7 @@ public class MainActivity extends AppCompatActivity {
             }
         });
 
-        webView.loadUrl("https://e19aa0bb417b9a7e-178-128-53-93.serveousercontent.com");
+        webView.loadUrl("https://enhance-humans-paragraphs-neil.trycloudflare.com");
     }
 
     @Override
